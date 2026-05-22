@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Pedro Voigt
 
-<!--
-**pedro-voigt/pedro-voigt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Unisinos (São Leopoldo, RS, Brazil), currently in my first year. Interested in software development, algorithms, artificial intelligence, and mathematics.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** C
+- **Tools:** Git, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Building projects to enhance my knowledge and capabilities
+- Pursuing a career in software development and artificial intelligence
+- Committed to academic excellence at Unisinos
+- Cambridge C1 Advanced English certification in progress
+
+## Contact
+[
+
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Voigt-0A66C2?style=flat&logo=linkedin)
+
+](https://linkedin.com/in/SEU-LINK-AQUI)
